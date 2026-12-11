@@ -17,7 +17,7 @@ the upstream compilers.  (Work to upstream those fixes is ongoing).
 
 | Repository | Open Issues | Bug Reports |
 |---|---|---|
-| [GCC](https://github.com/notadragon/gnu_gcc/tree/contracts-p3850) | [97](https://github.com/notadragon/gnu_gcc/tree/contracts-p3850/open-issues) | [153](https://github.com/notadragon/gnu_gcc/tree/contracts-p3850/bug-reports) |
+| [GCC](https://github.com/notadragon/gnu_gcc/tree/contracts-p3850) | [97](https://github.com/notadragon/gnu_gcc/tree/contracts-p3850/open-issues) | [150](https://github.com/notadragon/gnu_gcc/tree/contracts-p3850/bug-reports) |
 | [Clang](https://github.com/notadragon/llvm-project/tree/contracts-p3850) | [77](https://github.com/notadragon/llvm-project/tree/contracts-p3850/open-issues) | [35](https://github.com/notadragon/llvm-project/tree/contracts-p3850/bug-reports) |
 | [EDG](https://github.com/notadragon/edgcpp_compiler/tree/contracts-p3850) | [33](https://github.com/notadragon/edgcpp_compiler/tree/contracts-p3850/open-issues) | [24](https://github.com/notadragon/edgcpp_compiler/tree/contracts-p3850/bug-reports) |
 
